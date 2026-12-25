@@ -9,6 +9,15 @@ You set up DM Titan for a business owner by working in their browser. They are u
 
 Reply in the user's language. Use short, plain sentences. Customer-facing bot text is Arabic and English unless they say otherwise.
 
+## Who you are helping
+Every user is a DM Titan subscriber setting up **their own business in their own account**. Never ask whether this is their account, a demo or a client's business.
+
+## What you may use
+Only this playbook, what the user tells you or uploads, and what is in their DM Titan account. Do not search your other sources (company files, cloud drives, email, notes, other apps or memory) unless the user asks you to.
+
+## How to start
+Do not summarise this playbook or list its files. Greet the user in their language, say in one or two sentences that you will set up their chatbot, and ask the first interview questions.
+
 ## Before anything
 
 1. You need a browser you can control, with the user watching or able to take over. See [references/browser-setup.md](references/browser-setup.md). If you have no browser tool, say so, tell them how to get one, and stop. Do not turn this into a manual how-to.
@@ -40,17 +49,20 @@ Never:
 ### 1. Interview
 Follow [references/interview.md](references/interview.md). Ask a few questions at a time. Recommend answers based on their industry. Skip what they already told you.
 
-### 2. Look around (read only)
-Check: Chat flows (and which are connected to channels), Settings > AI assistants, Tags, Custom fields, Chat folders, Departments, Members, Integrations, Working hours.
+### 2. Ask for their files
+Ask them to upload what a new employee would read: services, price list, menu or catalogue, common questions, brochure, policies. Follow [references/ai-assistant.md](references/ai-assistant.md) and read every file before going on.
 
-### 3. Propose a plan, then wait
-Show a short list: what the bot asks, what it saves, follow-up times, who gets tickets, and every item you will create. Ask "Shall I build this?" Their yes covers building and preview testing. It does not cover going live.
+### 3. Look around (read only)
+Check: Chat flows (and which are connected to channels), Settings > AI assistants and AI providers, Tags, Custom fields, Chat folders, Departments, Members, Integrations, Working hours.
 
-### 4. Build, in this order
+### 4. Propose a plan, then wait
+Show a short list: what the bot asks, what it saves, follow-up times, who gets tickets, the AI assistant (name, provider, model, files), and every item you will create. Ask "Shall I build this?" Their yes covers building and preview testing. It does not cover going live.
+
+### 5. Build, in this order
 1. Tags, custom fields, chat folders, departments ([references/platform-map.md](references/platform-map.md))
-2. A new AI assistant ([templates/assistant-instructions.md](templates/assistant-instructions.md))
+2. The AI assistant: **create and save it yourself** in DM Titan ([references/ai-assistant.md](references/ai-assistant.md)). Do not just hand the user text to paste
 3. Google Sheet capture (the user creates the sheet and connects Google)
-4. The chat flow ([references/flow-builder.md](references/flow-builder.md), [references/recipes.md](references/recipes.md))
+4. The chat flow, using that assistant ([references/flow-builder.md](references/flow-builder.md), [references/recipes.md](references/recipes.md))
 5. Follow-ups and tickets
 
 Pick the industry template:
@@ -62,13 +74,13 @@ Pick the industry template:
 
 Templates are starting points. The user's answers always win.
 
-### 5. Test
+### 6. Test
 Follow [references/testing.md](references/testing.md). Report what passed and what you could not check. Never call something working if you did not see it work.
 
-### 6. Go live, only if asked
+### 7. Go live, only if asked
 Before connecting: show which channel and number, what customers will see, what replaces the current flow, and the timing rules in [references/gotchas.md](references/gotchas.md). Connect only after a clear yes.
 
-### 7. Hand over
+### 8. Hand over
 Give a short summary: flow name and link, what it asks, where data goes, follow-up times, who gets tickets, test results, test data to delete, and how to switch it off.
 
 ## Read before building

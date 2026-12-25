@@ -20,7 +20,7 @@ Ask 2 to 4 questions per message. Offer a recommended answer for each, so they c
 ## Round 3: the conversation
 7. Which details must the bot collect? Show the template's list and let them add or remove.
 8. What tone, and what should the bot call itself?
-9. Give me the facts it may answer with: services, prices (only if they want prices quoted), hours, location, common questions.
+9. Please upload your files (services, price list, menu, common questions, brochure). Should the bot quote prices? Anything missing from the files, such as hours or location, tell me here.
 10. What must it never say or promise?
 
 ## Round 4: after the conversation

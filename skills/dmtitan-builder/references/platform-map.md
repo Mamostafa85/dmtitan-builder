@@ -50,7 +50,7 @@ The **Create new** button in the top bar adds a contact, organization, ticket, t
 | AI assistant | /settings/assistants > Add assistant | Provider, name*, instructions*, model*, files (up to 4), knowledge base, default assistant |
 | MCP server | /settings/mcp-servers > Add MCP server | URL*, label*, description, authentication. Gives the AI outside tools, so ask first |
 
-Assistants accept PDF, DOCX, PPTX, TXT and CSV files, listed web pages (added one by one) and the knowledge base.
+Always use the cheapest model: see [ai-assistant.md](ai-assistant.md). Assistants accept PDF, DOCX, PPTX, TXT and CSV files, listed web pages (added one by one) and the knowledge base.
 
 ## Forms
 /settings/forms > Add new form. Name*, header, success and fail content, captcha. Actions on success: email, web push, create ticket, save to Google Sheet, webhook, redirect. Forms work only in the website live chat, so give other channels a different path.

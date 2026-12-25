@@ -1,9 +1,10 @@
 # DM Titan playbook
 
-A skill that lets an AI agent set up your DM Titan account for you. It asks about your business, proposes a plan, builds the chatbot in your browser, tests it and hands it over. Customer messages come in Arabic and English.
+A skill that lets an AI agent set up your DM Titan account for you. It asks about your business, reads the files you upload, creates your AI assistant on the lowest-cost model, proposes a plan, builds the chatbot in your browser, tests it and hands it over. Customer messages come in Arabic and English.
 
 ## You need
 - A DM Titan subscription (https://flow.dmtitan.tech)
+- Your price list, services, common questions or brochure (PDF, Word, PowerPoint, text or CSV)
 - An AI agent that can control a browser: Claude, Claude Code, ChatGPT, Codex, Google Antigravity or similar. See [browser setup](skills/dmtitan-builder/references/browser-setup.md)
 
 ## Start
