@@ -1,7 +1,7 @@
 # Recipes
 
 ## A. AI collects the customer's details
-1. Trigger **New thread started** > **AI integration** (new assistant, previous messages on, Loop on).
+1. Trigger **New thread started** > **AI integration** (the assistant the user chose, previous messages on, Loop on).
 2. One function per fact or small group, for example `Name`; `Area`; `Service`; `Quantity` and `Sizes`. Each description says when to call it: "Call as soon as the customer tells their name."
 3. Under each function port, connect **Run actions > Set variables**: `{Name}` = `{ai.Name}`, and so on for every argument.
 4. Add a last function with no arguments: "Call once when you have all required details." Connect it to the success message.

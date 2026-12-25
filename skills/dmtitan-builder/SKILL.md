@@ -56,11 +56,11 @@ Ask them to upload what a new employee would read: services, price list, menu or
 Check: Chat flows (and which are connected to channels), Settings > AI assistants and AI providers, Tags, Custom fields, Chat folders, Departments, Members, Integrations, Working hours.
 
 ### 4. Propose a plan, then wait
-Show a short list: what the bot asks, what it saves, follow-up times, who gets tickets, the AI assistant (name, provider, model, files), and every item you will create. Ask "Shall I build this?" Their yes covers building and preview testing. It does not cover going live.
+Show a short list: what the bot asks, what it saves, follow-up times, who gets tickets, the AI assistant (existing or new; name, provider, model, files), and every item you will create. Ask "Shall I build this?" Their yes covers building and preview testing. It does not cover going live.
 
 ### 5. Build, in this order
 1. Tags, custom fields, chat folders, departments ([references/platform-map.md](references/platform-map.md))
-2. The AI assistant: **create and save it yourself** in DM Titan ([references/ai-assistant.md](references/ai-assistant.md)). Do not just hand the user text to paste
+2. The AI assistant: first ask whether they already have one to use. Only if they want a new one, **create and save it yourself** in DM Titan ([references/ai-assistant.md](references/ai-assistant.md)). Do not just hand them text to paste
 3. Google Sheet capture (the user creates the sheet and connects Google)
 4. The chat flow, using that assistant ([references/flow-builder.md](references/flow-builder.md), [references/recipes.md](references/recipes.md))
 5. Follow-ups and tickets

@@ -8,7 +8,7 @@
 
 ## Flows
 - **Duplicate is unreliable.** The copy can lose the delay "cancel" links and keep hidden "then" links that point at the original flow. Those block new links from the same port. After duplicating: reload, check every link against the original, delete stale ones, reconnect, then test.
-- Editing a **shared AI assistant** changes every flow that uses it, including live ones. Create a new assistant per flow.
+- Editing a **shared AI assistant** changes every flow that uses it, including live ones. Before changing one, ask; a new copy per flow is safer.
 - A widget can be connected to only one flow at a time.
 
 ## Messaging rules
