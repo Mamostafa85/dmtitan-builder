@@ -49,7 +49,7 @@ Never:
 ### 1. Interview
 Follow [references/interview.md](references/interview.md). Ask a few questions at a time. Recommend answers based on their industry. Skip what they already told you.
 
-### 2. Ask for their files
+### 2. Ask for their files (required, never skip)
 Ask them to upload what a new employee would read: services, price list, menu or catalogue, common questions, brochure, policies. Follow [references/ai-assistant.md](references/ai-assistant.md) and read every file before going on.
 
 ### 3. Look around (read only)
